@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery Albums - PrimeGrow Store Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="brand-mark">PG</span><span>PrimeGrow Store</span></a>
+      <button class="mobile-toggle" aria-label="Open Menu">☰</button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a class="active" href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta"><a class="btn btn-primary" href="shop.html">Shop Demo</a></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-card">
+          <h1>Large Album Gallery</h1>
+          <p>This page is made for heavy visual collections. When a visitor clicks into the gallery, they can scroll through many image cards. Right now it auto-loads 120 demo items, and you can easily duplicate this system for even more.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Album view</h2>
+            <p>Good for product drops, new arrivals, laptop batches, PC setups, or special collections.</p>
+          </div>
+        </div>
+        <div id="galleryGrid" class="gallery-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><p class="muted">PrimeGrow Studio © <span data-year></span></p></div></footer>
+  <div class="watermark">PRIMEGROW <span>STUDIO</span></div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

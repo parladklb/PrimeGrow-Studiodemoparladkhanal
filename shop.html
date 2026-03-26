@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop - PrimeGrow Store Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="brand-mark">PG</span><span>PrimeGrow Store</span></a>
+      <button class="mobile-toggle" aria-label="Open Menu">☰</button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a class="active" href="shop.html">Shop</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-outline" href="login.html">Login</a>
+        <a class="btn btn-primary" href="contact.html">Get Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-card">
+          <h1>Shop Collection</h1>
+          <p>Filter products and preview a realistic store catalog. This page is ready to be expanded with your own real items, prices, and product photos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filters">
+          <input id="productSearch" class="input" style="max-width: 320px;" placeholder="Search products...">
+          <select id="categoryFilter" class="select" style="max-width: 220px;">
+            <option value="all">All Categories</option>
+            <option value="laptop">Laptop</option>
+            <option value="pc">PC</option>
+            <option value="accessory">Accessory</option>
+          </select>
+        </div>
+
+        <div class="product-grid">
+          <article class="card product-card" data-product-card data-category="laptop">
+            <div class="product-image"><img src="assets/images/product-laptop.svg" alt="MacBook style laptop"></div>
+            <div class="product-info">
+              <span class="badge">Laptop</span>
+              <h3>ProBook Creator 14</h3>
+              <p class="muted">Intel i7 · 16GB RAM · 512GB SSD</p>
+              <div class="price-row"><span class="price">฿24,900</span><a class="btn btn-outline" href="product.html">View</a></div>
+            </div>
+          </article>
+          <article class="card product-card" data-product-card data-category="laptop">
+            <div class="product-image"><img src="assets/images/product-laptop-2.svg" alt="Slim laptop"></div>
+            <div class="product-info">
+              <span class="badge">Laptop</span>
+              <h3>AirLite Student 13</h3>
+              <p class="muted">Lightweight · Long battery · Elegant design</p>
+              <div class="price-row"><span class="price">฿16,500</span><a class="btn btn-outline" href="product.html">View</a></div>
+            </div>
+          </article>
+          <article class="card product-card" data-product-card data-category="pc">
+            <div class="product-image"><img src="assets/images/product-pc.svg" alt="Gaming desktop PC"></div>
+            <div class="product-info">
+              <span class="badge">PC</span>
+              <h3>StormBox RX</h3>
+              <p class="muted">Ryzen 7 · RTX class design · 1TB SSD</p>
+              <div class="price-row"><span class="price">฿39,900</span><a class="btn btn-outline" href="product.html">View</a></div>
+            </div>
+          </article>
+          <article class="card product-card" data-product-card data-category="pc">
+            <div class="product-image"><img src="assets/images/product-pc-2.svg" alt="Workstation desktop PC"></div>
+            <div class="product-info">
+              <span class="badge">PC</span>
+              <h3>StudioCore Tower</h3>
+              <p class="muted">Editing workstation · Quiet airflow · Premium case</p>
+              <div class="price-row"><span class="price">฿44,500</span><a class="btn btn-outline" href="product.html">View</a></div>
+            </div>
+          </article>
+          <article class="card product-card" data-product-card data-category="accessory">
+            <div class="product-image"><img src="assets/images/product-accessory.svg" alt="Mechanical keyboard"></div>
+            <div class="product-info">
+              <span class="badge">Accessory</span>
+              <h3>PrimeKeys Mechanical</h3>
+              <p class="muted">Wireless keyboard · Hot swap feel · Clean profile</p>
+              <div class="price-row"><span class="price">฿1,990</span><a class="btn btn-outline" href="product.html">View</a></div>
+            </div>
+          </article>
+          <article class="card product-card" data-product-card data-category="accessory">
+            <div class="product-image"><img src="assets/images/product-headphones.svg" alt="Headphones"></div>
+            <div class="product-info">
+              <span class="badge">Accessory</span>
+              <h3>QuietBeat Pro</h3>
+              <p class="muted">Over-ear headphones · Modern retail presentation</p>
+              <div class="price-row"><span class="price">฿2,690</span><a class="btn btn-outline" href="product.html">View</a></div>
+            </div>
+          </article>
+          <article class="card product-card" data-product-card data-category="accessory">
+            <div class="product-image"><img src="assets/images/product-phone.svg" alt="Smartphone"></div>
+            <div class="product-info">
+              <span class="badge">Accessory</span>
+              <h3>Nova Phone X</h3>
+              <p class="muted">Premium phone display card for mobile shop demos</p>
+              <div class="price-row"><span class="price">฿12,900</span><a class="btn btn-outline" href="product.html">View</a></div>
+            </div>
+          </article>
+          <article class="card product-card" data-product-card data-category="laptop">
+            <div class="product-image"><img src="assets/images/product-laptop-3.svg" alt="Business laptop"></div>
+            <div class="product-info">
+              <span class="badge">Laptop</span>
+              <h3>OfficeBook Plus</h3>
+              <p class="muted">Business style card · Trusted clean layout</p>
+              <div class="price-row"><span class="price">฿19,800</span><a class="btn btn-outline" href="product.html">View</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><div class="brand"><span class="brand-mark">PG</span><span>PrimeGrow Store Demo</span></div></div>
+      <div><strong>Catalog Style</strong><p class="muted">Search and filter ready</p></div>
+      <div><strong>PrimeGrow Studio © <span data-year></span></strong></div>
+    </div>
+  </footer>
+  <div class="watermark">PRIMEGROW <span>STUDIO</span></div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
