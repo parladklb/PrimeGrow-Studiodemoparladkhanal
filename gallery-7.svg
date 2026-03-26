@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+    <rect width="900" height="900" fill="#bbf7d0"/>
+    <rect x="90" y="90" width="720" height="720" rx="42" fill="rgba(255,255,255,0.7)" stroke="rgba(17,24,39,0.07)"/>
+    <text x="450" y="390" text-anchor="middle" font-size="58" font-family="Arial" font-weight="800" fill="#111827">Gallery Demo 7</text>
+    <text x="450" y="470" text-anchor="middle" font-size="28" font-family="Arial" font-weight="700" fill="#334155">PrimeGrow Studio</text>
+    <text x="450" y="780" text-anchor="middle" font-size="34" font-family="Arial" font-weight="800" fill="rgba(17,24,39,0.16)">WATERMARK</text>
+    </svg>

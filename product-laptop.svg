@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#eff6ff"/>
+        <stop offset="100%" stop-color="#bfdbfe"/>
+      </linearGradient>
+    </defs>
+    <rect width="1200" height="900" fill="url(#g)"/>
+    <circle cx="950" cy="160" r="170" fill="rgba(255,255,255,0.55)"/>
+    <circle cx="200" cy="730" r="230" fill="rgba(255,255,255,0.45)"/>
+    <rect x="110" y="120" rx="38" ry="38" width="980" height="660" fill="rgba(255,255,255,0.75)" stroke="rgba(17,24,39,0.06)"/>
+    <rect x="170" y="190" rx="24" ry="24" width="520" height="360" fill="white" stroke="#e5e7eb"/>
+    <rect x="730" y="190" rx="24" ry="24" width="300" height="120" fill="white" stroke="#e5e7eb"/>
+    <rect x="730" y="340" rx="24" ry="24" width="300" height="120" fill="white" stroke="#e5e7eb"/>
+    <rect x="730" y="490" rx="24" ry="24" width="300" height="180" fill="white" stroke="#e5e7eb"/>
+    <text x="170" y="120" font-size="56" font-family="Arial, Helvetica, sans-serif" font-weight="800" fill="#111827">Laptop Collection</text>
+    <text x="170" y="620" font-size="28" font-family="Arial, Helvetica, sans-serif" font-weight="600" fill="#475467">Premium placeholder image for demo website</text>
+    <text x="170" y="662" font-size="28" font-family="Arial, Helvetica, sans-serif" font-weight="600" fill="#475467">Replace this SVG with your real product photos anytime</text>
+    <text x="820" y="255" text-anchor="middle" font-size="28" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#111827">Clean UI</text>
+    <text x="820" y="405" text-anchor="middle" font-size="28" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#111827">Shop Ready</text>
+    <text x="820" y="585" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, sans-serif" font-weight="800" fill="#111827">PrimeGrow Studio</text>
+    <text x="600" y="820" text-anchor="middle" font-size="42" font-family="Arial, Helvetica, sans-serif" font-weight="800" fill="rgba(17,24,39,0.16)">PRIMEGROW STUDIO</text>
+    </svg>
